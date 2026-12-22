@@ -1,0 +1,85 @@
+settings       lmb.toml: LARP_DISPLAY_MODE=fullscreen
+settings       lmb.toml: LARP_VSYNC=0
+settings       lmb.toml: LARP_HDR_AUTO=1
+settings       lmb.toml: LARP_HDR_TONEMAP=renodrt
+settings       lmb.toml: LARP_HDR_PAPER_WHITE=150
+settings       lmb.toml: LARP_HDR_GAME_NITS=150
+settings       lmb.toml: LARP_HDR_BRIGHTNESS=1.00
+settings       lmb.toml: LARP_UNFOCUSED_FPS=30
+settings       lmb.toml: LARP_FRAME_GENERATION=2x
+settings       lmb.toml: LARP_REFLEX=on
+settings       lmb.toml: LARP_UPSCALER=dlss
+settings       lmb.toml: LARP_UPSCALER_SCALE=balanced
+settings       lmb.toml: LARP_SHARPENING=off
+settings       lmb.toml: LARP_FG_CAMERA=projection
+settings       lmb.toml: LARP_SHARPEN_MODE=cas
+settings       lmb.toml: LARP_DOF=1
+settings       lmb.toml: LARP_VIGNETTE=1
+settings       lmb.toml: LARP_AIM_VIGNETTE=1
+settings       lmb.toml: LARP_LOD_SCALE_DEFAULT=1.00
+settings       lmb.toml: LARP_SKIP_INTRO=1
+settings       lmb.toml: LARP_HAIR_TILE_SHADOWS=1
+settings       lmb.toml: LARP_ANISO_16=1
+settings       lmb.toml: LARP_WEATHER_FIX=1
+settings       lmb.toml: LARP_RAIN_FIX=1
+settings       lmb.toml: LARP_PREWARM_TIER=full
+settings       lmb.toml: LARP_MIXED_INPUT=1
+settings       lmb.toml: LARP_DS_TOUCHPAD_MAP=1
+settings       lmb.toml: LARP_PAD_FIRST_PERSON=off
+settings       lmb.toml: LARP_DS_HAPTICS=1
+settings       lmb.toml: LARP_HAPTICS_GAIN_DB=8
+settings       lmb.toml: LARP_DS_TRIGGERS=1
+settings       lmb.toml: LARP_DS_TRIGGER_STRENGTH=100
+settings       lmb.toml: LARP_DS_SPEAKER=1
+settings       lmb.toml: LARP_DS_SPEAKER_GAIN_DB=0
+settings       lmb.toml: LARP_DS_POLICE_RADIO=1
+settings       lmb.toml: LARP_PERF_OVERLAY=mini
+settings       lmb.toml: LARP_OVERLAY_PAD_CHORD=1
+settings       lmb.toml: LARP_PERF_OVERLAY_STYLE=modern
+settings       lmb.toml: LARP_SHADER_TOAST=1
+settings       lmb.toml: LARP_PANEL_CORNER=top-right
+settings       lmb.toml: LARP_RR_RT_BLEND=off
+settings       Settings pipeline
+settings       Upscaler: dlss -> dlss
+settings       Ray Reconstruction: off -> off
+settings       Frame generation: auto 2x -> dlss_streamline 2x
+settings       MFG Unlocker: off -> off
+settings       DLSS 5 NR: off -> off
+settings       Latency: reflex -> reflex
+settings       Frame Warp: off -> off
+settings       HDR: off -> off
+settings       pipeline: LARP_FRAME_GENERATOR=dlss
+settings       pipeline: LARP_FG_BACKEND=streamline
+settings       pipeline: LARP_FRAME_GENERATION=2x
+settings       pipeline: LARP_XESS_FG=0
+settings       pipeline: LARP_REFLEX=on
+mods           winmm.dll: C:\WINDOWS\SYSTEM32\WINMM.dll (Windows' own, already loaded at startup); program real name while it loaded
+build          Xbox Series master (b99f876b74d4a77f03af5f878223b27bd647b5c35a79d5decd9f716504239e93)
+mapped at      0x7ff9a15e0000 (preferred 0x140000000)
+title          7952987A, storage C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\data\7952987A/storage (2048 MB)
+console        Xbox Series S
+title dll      xboxbvhbuilder.dll at 0x7ffa01a40000
+title dll      amd_fidelityfx_loader_xbox.dll at 0x7ffa1c230000
+title dll      libhttpclient.gdk.dll at 0x7ff9f7420000
+title dll      bink2scarlett.dll at 0x7ffa00400000
+bound          xboxbvhbuilder.dll: 9 hle, 48 host, 0 title, 0 missing
+bound          amd_fidelityfx_loader_xbox.dll: 4 hle, 18 host, 0 title, 0 missing
+bound          libhttpclient.gdk.dll: 27 hle, 171 host, 0 title, 0 missing
+bound          bink2scarlett.dll: 10 hle, 50 host, 0 title, 0 missing
+bound          game_scarlett_master.exe: 98 hle, 417 host, 72 title, 0 missing
+prompts        live button prompts: hook placed
+settings       C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\lmb.toml: 19 of 134 options set: resolution=2560x1080, frame_rate=unlimited, upscaler=dlss, upscaler_mode=balanced, upscaler_sharpening=off, frame_generation=2x, reflex=on, texture_detail=full, vram_limit=off, texture_bias=auto, hdr_tonemap=renodrt, hdr_peak_nits=display, hdr_game_nits=150, first_person=off, motion_blur=on, motion_blur_limit=16, motion_blur_scale=1, gamma=15, tree_tessellation_enabled=off
+resolution     the title's output size this run: 2560x1080 from C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\lmb.toml
+resolution     native SDR display mode 2560x1080
+dlss           DLSS: NGX core C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_a627cd0923d8a1e4\_nvngx.dll, model folder C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\bin\dlss, C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\bin\streamline, preset default, parameter maps with overloads in reverse order; Ray Reconstruction available (dlss-rr; preset default)
+dlss           FSR: FidelityFX loader C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\bin\fsr\amd_fidelityfx_loader_dx12.dll; upscaler versions 3.1.6, 2.3.4; frame generation versions 3.1.6
+dlss           DittoSR not there: no C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           XeSS: XeSS 2.0.2 at C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\bin\xess\libxess.dll
+dlss           frame generation by DLSS available: at most 5 generated to each frame of the title (6x)
+dlss           frame generation by FSR available: at most 1 generated to each frame of the title (2x); versions 3.1.6
+dlss           frame generation by MVFG available: at most 5 generated to each frame of the title (6x)
+dlss           frame generation by DittoSR not there: DittoSR is not there: no C:\GTA.6.Recomp-InsaneRamZes\Launcher\larp-more-better\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           frame generation by DLSS at the start, 1 generated to each frame (2x); changed in the layer's menu, made at the first present it is on for
+surgical recomp [occlusion]: 4 of 4 CPreScanGraph software occlusion functions replaced in Rust (avx2+fma, default on; LARP_OCCLUSION_AVX512=0 turns it off)
+settings       the title's first settings apply: ours put in: resolution 2560x1080 (the title's 1920x1080), frame_rate unlimited (the title's 30), motion_blur on (the title's on), motion_blur_limit 16 (the title's 16), motion_blur_scale 1 (the title's 1), gamma 15 (the title's 15), tree_tessellation_enabled off (the title's off)
+resolution     title presented a 2560x1080 primary plane
